@@ -1,1 +1,162 @@
 
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eZcoDiN | Developer Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --accent: #6366f1;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, var(--bg), #1e1e2e);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 0 1.5rem;
+    }
+    header {
+      text-align: center;
+      padding: 4rem 0 2rem;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      background: linear-gradient(90deg, var(--accent), #22d3ee);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    header p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      margin-top: .5rem;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      border: 1px solid var(--accent);
+      padding: .5rem 1rem;
+      border-radius: 8px;
+      transition: all .3s ease;
+    }
+    nav a:hover {
+      background: var(--accent);
+      color: white;
+      transform: scale(1.05);
+    }
+    section {
+      max-width: 900px;
+      margin: 3rem auto;
+      background: var(--card);
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.3);
+    }
+    section h2 {
+      color: var(--accent);
+      margin-bottom: 1rem;
+      font-size: 1.6rem;
+    }
+    section p, li {
+      color: var(--muted);
+    }
+    ul {
+      margin-top: .5rem;
+      list-style: none;
+    }
+    ul li {
+      margin-bottom: .5rem;
+    }
+    .projects {
+      display: grid;
+      gap: 1rem;
+    }
+    .project {
+      background: rgba(255,255,255,0.05);
+      padding: 1rem;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.1);
+      transition: transform .3s ease;
+    }
+    .project:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+    @media (max-width: 700px) {
+      header h1 { font-size: 2rem; }
+      section { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>eZcoDiN</h1>
+    <p>Software Developer Intern • Java | Spring Boot | React | MongoDB</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hey there 👋 I’m <strong>eZcoDiN</strong>, a software developer intern passionate about building smart, efficient, and scalable apps. I love blending traditional coding discipline with modern frameworks like Spring Boot and React. My goal? Ship clean code that makes real impact.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>💻 Languages: Java, JavaScript, Python</li>
+      <li>⚙️ Frameworks: Spring Boot, React, Node.js</li>
+      <li>🗄️ Databases: MongoDB, DynamoDB, MySQL</li>
+      <li>☁️ Tools: Docker, Jenkins, GitHub Actions</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Jobrithm</h3>
+        <p>AI-powered resume analyzer and job tracker built with Spring Boot, React, and MongoDB. Uses OpenAI integration for smart resume insights.</p>
+      </div>
+      <div class="project">
+        <h3>IoT Smart Home Dashboard</h3>
+        <p>Console-based IoT simulation project with design patterns and DynamoDB integration for device management.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:ezcodin@gmail.com" style="color:var(--accent)">ezcodin@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/ezcodin" style="color:var(--accent)">github.com/ezcodin</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/ezcodin" style="color:var(--accent)">linkedin.com/in/ezcodin</a></p>
+  </section>
+
+  <footer>
+    © 2025 eZcoDiN — Built with ❤️ and hosted on GitHub Pages.
+  </footer>
+</body>
+</html>
